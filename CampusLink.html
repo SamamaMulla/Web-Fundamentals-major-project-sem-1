@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusLink</title>
+  <link rel="stylesheet" href="./CampusLink.css">
+</head>
+
+<body>
+
+  <!-- Admin Login Page -->
+  <section id="loginPage" class="login-page">
+    <div class="login-card">
+      <h1>CampusLink</h1>
+      <p>Admin Login</p>
+
+      <form id="loginForm">
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter username"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter password"
+          required
+        >
+
+        <button type="submit">Login</button>
+        <p id="loginMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Main Student Portal  -->
+  <div id="portal" hidden>
+
+    <header>
+      <h1>CampusLink</h1>
+      <p>Student Portal</p>
+      <button id="logoutBtn">Logout</button>
+    </header>
+
+    <!-- Navigation bar -->
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#details-box">Student Info</a>
+      <a href="#selected-box">Selected</a>
+    </nav>
+
+    <main id="top">
+
+      <!-- Search and sorting section -->
+      <section class="bar">
+        <input type="text" id="searchBox"
+        placeholder="Search name, roll no or course...">
+
+        <select id="sortBox">
+          <option value="none">Sort: Default</option>
+          <option value="name">Name (A-Z)</option>
+          <option value="cgpa">CGPA (High to Low)</option>
+        </select>
+      </section>
+
+      <!-- Student records table -->
+      <section>
+        <p id="msg"></p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Roll No</th>
+              <th>Name</th>
+              <th>Course</th>
+              <th>Sem</th>
+              <th>CGPA</th>
+            </tr>
+          </thead>
+
+          <tbody id="tbody"></tbody>
+        </table>
+      </section>
+
+      <!-- Student details and selected students -->
+      <section class="bottom">
+
+        <div id="details-box" class="card">
+          <h3>Selected Student Details</h3>
+          <p id="info">Click any row to see details.</p>
+        </div>
+
+        <div id="selected-box" class="card">
+          <h3>Selected Students (double click row)</h3>
+          <ul id="favList"></ul>
+        </div>
+
+      </section>
+    </main>
+
+    <footer>
+      <p>CampusLink</p>
+    </footer>
+
+  </div>
+
+  <script src="./CampusLink.js"></script>
+
+</body>
+</html>

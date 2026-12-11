@@ -1,0 +1,87 @@
+[
+  {
+    "rollNo": "CS101",
+    "name": "Aarav Sharma",
+    "course": "B.Tech CSE",
+    "semester": 1,
+    "cgpa": 8.9
+  },
+  {
+    "rollNo": "CS102",
+    "name": "Diya Patel",
+    "course": "B.Tech CSE",
+    "semester": 1,
+    "cgpa": 9.4
+  },
+  {
+    "rollNo": "IT201",
+    "name": "Rohan Verma",
+    "course": "B.Tech IT",
+    "semester": 3,
+    "cgpa": 7.8
+  },
+  {
+    "rollNo": "CS103",
+    "name": "Ananya Nair",
+    "course": "B.Tech CSE",
+    "semester": 1,
+    "cgpa": 9.1
+  },
+  {
+    "rollNo": "AI301",
+    "name": "Kabir Singh",
+    "course": "B.Tech AI & DS",
+    "semester": 5,
+    "cgpa": 8.2
+  },
+  {
+    "rollNo": "EC204",
+    "name": "Sneha Kulkarni",
+    "course": "B.Tech ECE",
+    "semester": 3,
+    "cgpa": 8.6
+  },
+  {
+    "rollNo": "CS104",
+    "name": "Vikramaditya Rao",
+    "course": "B.Tech CSE",
+    "semester": 1,
+    "cgpa": 7.5
+  },
+  {
+    "rollNo": "AI302",
+    "name": "Meera Joshi",
+    "course": "B.Tech AI & DS",
+    "semester": 5,
+    "cgpa": 9.6
+  },
+  {
+    "rollNo": "IT202",
+    "name": "Siddharth Malhotra",
+    "course": "B.Tech IT",
+    "semester": 3,
+    "cgpa": 8.1
+  },
+  {
+    "rollNo": "CS105",
+    "name": "Priya Deshmukh",
+    "course": "B.Tech CSE",
+    "semester": 1,
+    "cgpa": 8.8
+  },
+  {
+    "rollNo": "EC205",
+    "name": "Aditya Mishra",
+    "course": "B.Tech ECE",
+    "semester": 3,
+    "cgpa": 7.9
+  },
+  {
+    "rollNo": "AI303",
+    "name": "Kavya Reddy",
+    "course": "B.Tech AI & DS",
+    "semester": 5,
+    "cgpa": 9.2
+  }
+  
+]
